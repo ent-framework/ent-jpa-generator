@@ -1,0 +1,21 @@
+plugins {
+	id 'net.entframework.java-conventions'
+}
+
+description = "Mybatis Generator Gradle Plugin"
+
+dependencies {
+	api project(':ent-jpa-generator-core')
+	implementation gradleApi()
+}
+
+publishing {
+	publications {
+		mavenJava(MavenPublication) {
+			pom {
+				name = 'Mybatis Generator Gradle Plugin'
+				description = 'Mybatis Generator Gradle Plugin using entframework'
+			}
+		}
+	}
+}
